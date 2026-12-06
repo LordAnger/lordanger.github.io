@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Глеб Спесивцев | аналитик данных</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- шапка -->
+<header id="header">
+  <div class="wrap">
+    <a href="#home" class="logo"><img src="img/logo.svg" alt="логотип"> Глеб Спесивцев</a>
+    <div class="menu-btn" id="menuBtn">&#9776;</div>
+    <nav id="menu">
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#works">Портфолио</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<!-- главная -->
+<section id="home">
+  <div class="wrap home">
+    <div class="home-text">
+      <p class="small">// аналитик данных, студент ГУАП</p>
+      <h1>Превращаю таблицы и логи в понятные выводы</h1>
+      <p>Собираю и чищу данные, ищу в них закономерности и показываю результат
+      в дашбордах. Чтобы решения принимались по цифрам, а не наугад.</p>
+      <a href="#works" class="btn">Мои работы</a>
+      <a href="#contacts" class="btn btn2">Связаться</a>
+    </div>
+  </div>
+</section>
+
+<!-- обо мне -->
+<section id="about">
+  <div class="wrap about">
+    <img src="img/photo_5474401917652902017_x.jpg" alt="моё фото" class="photo">
+    <div>
+      <h2>Обо мне</h2>
+      <p>Меня зовут Глеб, я учусь в Санкт-Петербургском государственном университете
+      аэрокосмического приборостроения. Анализом данных заинтересовался, когда 
+      почле учёбы в яндекс лицее. С друзьями поступили на курсы специализации так же от яндекса
+      Сначала на курс "Анализ данных", а потом на курс "Большие данные"оказалось, что за сухими 
+      цифрами прячутся вполне конкретные ответы на вопросы.</p>
+      <p>Сейчас помогаю небольшим проектам разобраться в своих данных: выгружаю их из
+      баз через SQL, чищу и объединяю в Python, проверяю гипотезы статистикой и собираю
+      дашборды, по которым видно главное за минуту. Стараюсь объяснять выводы простым
+      языком, без лишних терминов. Беру учебные исследования и небольшие заказы.</p>
+      <p><b>Чем пользуюсь:</b></p>
+      <ul class="skills">
+        <li>SQL (PostgreSQL)</li>
+        <li>Python — pandas, numpy</li>
+        <li>matplotlib, seaborn</li>
+        <li>Excel, Power Query</li>
+        <li>DataLens, Power BI</li>
+        <li>A/B-тесты, статистика</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- портфолио -->
+<section id="works">
+  <div class="wrap">
+    <h2>Портфолио</h2>
+    <p>Несколько исследований и дашбордов, которые я делал.</p>
+    <div class="gallery">
+      <div class="card">
+        <img src="img/project-sales.svg" alt="дашборд продаж">
+        <h3>Дашборд продаж кофейни</h3>
+        <p>Выручка, средний чек и загруженность по дням недели.</p>
+      </div>
+      <div class="card">
+        <img src="img/project-ab.svg" alt="A/B-тест">
+        <h3>A/B-тест кнопки заказа</h3>
+        <p>Проверил гипотезу — конверсия выросла на 12%.</p>
+      </div>
+      <div class="card">
+        <img src="img/project-churn.svg" alt="отток клиентов">
+        <h3>Отток клиентов</h3>
+        <p>Когортный анализ, нашёл сегменты, которые уходят чаще.</p>
+      </div>
+      <div class="card">
+        <img src="img/project-grades.svg" alt="успеваемость группы">
+        <h3>Успеваемость группы</h3>
+        <p>Распределение оценок и связь с посещаемостью.</p>
+      </div>
+      <div class="card">
+        <img src="img/project-geo.svg" alt="карта заказов">
+        <h3>Заказы по районам СПб</h3>
+        <p>Тепловая карта, чтобы выбрать место для новой точки.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- контакты -->
+<section id="contacts">
+  <div class="wrap contacts">
+    <div>
+      <h2>Контакты</h2>
+      <p>Телефон: <a href="tel:+79018687030">+7 (901) 868-70-30</a></p>
+      <p>Почта: <a href="spesivtcevgleb@gmail.com">spesivtcevgleb@gmail.com</a></p>
+      <p>Город: Санкт-Петербург</p>
+    </div>
+
+    <form id="form">
+      <label for="name">Имя</label>
+      <input type="text" id="name" placeholder="Ваше имя">
+
+      <label for="email">Email</label>
+      <input type="text" id="email" placeholder="spesivtcevgleb@gmail.com">
+
+      <label for="message">Сообщение</label>
+      <textarea id="message" rows="5" placeholder="Ваше сообщение"></textarea>
+
+      <div id="formMsg"></div>
+      <button type="submit" class="btn">Отправить</button>
+    </form>
+  </div>
+</section>
+
+<!-- подвал -->
+<footer>
+  <div class="wrap foot">
+    <p>&copy; 2026 Глеб Спесивцев</p>
+    <p>
+      <a href="tel:+79018687030">+7 (901) 868-70-30</a> &nbsp;|&nbsp;
+      <a href="spesivtcevgleb@gmail.com">spesivtcevgleb@gmail.com</a>
+    </p>
+    <div class="soc">
+      <a href="https://vk.ru/lordanger" target="_blank" title="ВКонтакте">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12.8 17.5C6.9 17.5 3.5 13.4 3.3 6.5h3c.1 5 2.3 7.2 4.1 7.6V6.5h2.8v4.3c1.7-.2 3.6-2.2 4.2-4.3h2.8c-.5 2.7-2.4 4.7-3.8 5.5 1.4.7 3.6 2.4 4.4 5.5h-3.1c-.7-2.1-2.3-3.7-4.5-3.9v3.9h-.4Z"/></svg>
+      </a>
+      <a href="https://t.me/lordanger" target="_blank" title="Telegram">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M21.4 4.2 2.9 11.3c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM8.9 14l9.3-5.9c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2L8.9 14Z"/></svg>
+      </a>
+      <a href="https://github.com/lordanger" target="_blank" title="GitHub">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
